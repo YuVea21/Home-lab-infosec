@@ -1,0 +1,263 @@
+Linux Debian-serv 6.1.0-56-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.192-2 (2026-11-16) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Fri Dec  4 18:26:18 2026 from 192.168.56.1
+super-user@Debian-serv:~$ sudo /var/ossec/bin/wazuh-logtest
+[sudo] password for super-user:
+Starting wazuh-logtest v4.14.11
+Type one log per line
+
+100103 -
+Dec  4 18:30:27 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62085,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  4 18:30:27 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62085,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218'
+        timestamp: 'Dec  4 18:30:27'
+        hostname: 'filterlog[21934]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '1'
+        mail: 'False'
+**Alert to be generated.
+
+100103 -
+Dec  4 18:31:48 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,1,0,0,DF,2,igmp,36,192.168.0.1,224.0.0.1,datalength=12
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  4 18:31:48 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,1,0,0,DF,2,igmp,36,192.168.0.1,224.0.0.1,datalength=12'
+        timestamp: 'Dec  4 18:31:48'
+        hostname: 'filterlog[21934]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '2'
+        mail: 'False'
+**Alert to be generated.
+
+100103 -
+Nov 30 20:03:57 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,15580,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Nov 30 20:03:57 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,15580,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218'
+        timestamp: 'Nov 30 20:03:57'
+        hostname: 'filterlog[19989]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '3'
+        mail: 'False'
+**Alert to be generated.
+
+100102 -
+Dec  1 19:25:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,pass,in,4,0x0,,64,54321,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51234,22,0,S,2981726451,,65535,,mss;sackOK;TS;nop;wscale
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  1 19:25:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,pass,in,4,0x0,,64,54321,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51234,22,0,S,2981726451,,65535,,mss;sackOK;TS;nop;wscale'
+        timestamp: 'Dec  1 19:25:00'
+        hostname: 'pfSense'
+        program_name: 'filterlog'
+
+**Phase 2: Completed decoding.
+        name: 'pf'
+        action: 'in'
+        dstip: '51234'
+        dstport: '0'
+        id: 'em0'
+        protocol: '60'
+        srcip: '192.168.10.20'
+        srcport: '22'
+
+**Phase 3: Completed filtering (rules).
+        id: '87700'
+        level: '0'
+        description: 'pfSense firewall rules grouped.'
+        groups: '['pfsense']'
+        firedtimes: '1'
+        mail: 'False'
+
+100102 -
+Dec  1 19:25:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,pass,in,4,0x0,,64,54321,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51234,22,0,S,2981726451,,65535,,mss;sackOK;TS;nop;wscale
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  1 19:25:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,pass,in,4,0x0,,64,54321,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51234,22,0,S,2981726451,,65535,,mss;sackOK;TS;nop;wscale'
+        timestamp: 'Dec  1 19:25:00'
+        hostname: 'pfSense'
+        program_name: 'filterlog'
+
+**Phase 2: Completed decoding.
+        name: 'pf'
+        action: 'in'
+        dstip: '51234'
+        dstport: '0'
+        id: 'em0'
+        protocol: '60'
+        srcip: '192.168.10.20'
+        srcport: '22'
+
+**Phase 3: Completed filtering (rules).
+        id: '87700'
+        level: '0'
+        description: 'pfSense firewall rules grouped.'
+        groups: '['pfsense']'
+        firedtimes: '2'
+        mail: 'False'
+
+100201 -
+{"win":{"system":{"providerName":"Microsoft-Windows-Security-Auditing","providerGuid":"{54849625-5478-4994-a5ba-3e3b0328c30d}","eventID":"4769","version":"0","level":"0","task":"14337","opcode":"0","keywords":"0x8020000000000000","systemTime":"2026-12-04T21:53:21.4293408Z","eventRecordID":"7443","processID":"620","threadID":"1796","channel":"Security","computer":"DC01.lab.internal","severityValue":"AUDIT_SUCCESS","message":"A Kerberos service ticket was requested."},"eventdata":{"targetUserName":"Administrator@LAB.INTERNAL","targetDomainName":"LAB.INTERNAL","serviceName":"svc_test","serviceSid":"S-1-5-21-2846650737-283158519-1705011560-1104","ticketOptions":"0x40810010","ticketEncryptionType":"0x17","ipAddress":"::ffff:192.168.0.103","ipPort":"40518","status":"0x0","logonGuid":"{cb994d47-ee63-1b5b-a033-1f39fe474ce5}"}}}
+
+**Phase 1: Completed pre-decoding.
+        full event: '{"win":{"system":{"providerName":"Microsoft-Windows-Security-Auditing","providerGuid":"{54849625-5478-4994-a5ba-3e3b0328c30d}","eventID":"4769","version":"0","level":"0","task":"14337","opcode":"0","keywords":"0x8020000000000000","systemTime":"2026-12-04T21:53:21.4293408Z","eventRecordID":"7443","processID":"620","threadID":"1796","channel":"Security","computer":"DC01.lab.internal","severityValue":"AUDIT_SUCCESS","message":"A Kerberos service ticket was requested."},"eventdata":{"targetUserName":"Administrator@LAB.INTERNAL","targetDomainName":"LAB.INTERNAL","serviceName":"svc_test","serviceSid":"S-1-5-21-2846650737-283158519-1705011560-1104","ticketOptions":"0x40810010","ticketEncryptionType":"0x17","ipAddress":"::ffff:192.168.0.103","ipPort":"40518","status":"0x0","logonGuid":"{cb994d47-ee63-1b5b-a033-1f39fe474ce5}"}}}'
+
+**Phase 2: Completed decoding.
+        name: 'json'
+        win.eventdata.ipAddress: '::ffff:192.168.0.103'
+        win.eventdata.ipPort: '40518'
+        win.eventdata.logonGuid: '{cb994d47-ee63-1b5b-a033-1f39fe474ce5}'
+        win.eventdata.serviceName: 'svc_test'
+        win.eventdata.serviceSid: 'S-1-5-21-2846650737-283158519-1705011560-1104'
+        win.eventdata.status: '0x0'
+        win.eventdata.targetDomainName: 'LAB.INTERNAL'
+        win.eventdata.targetUserName: 'Administrator@LAB.INTERNAL'
+        win.eventdata.ticketEncryptionType: '0x17'
+        win.eventdata.ticketOptions: '0x40810010'
+        win.system.channel: 'Security'
+        win.system.computer: 'DC01.lab.internal'
+        win.system.eventID: '4769'
+        win.system.eventRecordID: '7443'
+        win.system.keywords: '0x8020000000000000'
+        win.system.level: '0'
+        win.system.message: 'A Kerberos service ticket was requested.'
+        win.system.opcode: '0'
+        win.system.processID: '620'
+        win.system.providerGuid: '{54849625-5478-4994-a5ba-3e3b0328c30d}'
+        win.system.providerName: 'Microsoft-Windows-Security-Auditing'
+        win.system.severityValue: 'AUDIT_SUCCESS'
+        win.system.systemTime: '2026-12-04T21:53:21.4293408Z'
+        win.system.task: '14337'
+        win.system.threadID: '1796'
+        win.system.version: '0'
+
+100105 -
+Dec  4 18:30:27 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62085,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+Dec  4 18:30:28 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62133,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+Dec  4 18:30:33 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62727,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+Dec  4 18:30:33 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62720,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+Dec  4 18:30:38 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62788,0,DF,17,udp,238,192.168.0.10**Phase 1: Completed pre-decoding.
+        full event: 'Dec  4 18:30:38 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62788,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218Dec  4 18:30:27 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62085,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218'
+        timestamp: 'Dec  4 18:30:38'
+        hostname: 'filterlog[21934]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '5'
+        mail: 'False'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  4 18:30:28 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62133,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218'
+        timestamp: 'Dec  4 18:30:28'
+        hostname: 'filterlog[21934]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '6'
+        mail: 'False'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  4 18:30:33 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62727,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218'
+        timestamp: 'Dec  4 18:30:33'
+        hostname: 'filterlog[21934]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '7'
+        mail: 'False'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  4 18:30:33 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62720,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218'
+        timestamp: 'Dec  4 18:30:33'
+        hostname: 'filterlog[21934]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '8'
+        mail: 'False'
+**Alert to be generated.
+
+2,255.255.255.255,6537,6537,218
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  4 18:30:38 filterlog[21934]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,62788,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218'
+        timestamp: 'Dec  4 18:30:38'
+        hostname: 'filterlog[21934]:'
+
+**Phase 2: Completed decoding.
+        name: 'filterlog'
+
+**Phase 3: Completed filtering (rules).
+        id: '100105'
+        level: '9'
+        description: 'Multiple pfSense block events in short timeframe.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '1'
+        frequency: '5'
+        mail: 'False'
+        mitre.id: '['T1046']'
+        mitre.tactic: '['Discovery']'
+        mitre.technique: '['Network Service Discovery']'
+**Alert to be generated.
+```[cite: 4]
