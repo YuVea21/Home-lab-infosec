@@ -1,0 +1,58 @@
+super-user@Debian-serv:~$ sudo /var/ossec/bin/wazuh-logtest
+Starting wazuh-logtest v4.14.11
+Type one log per line
+
+Dec  1 19:26:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,block,in,4,0x0,,64,54323,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51236,22,0,S,2981726453,,65535,,mss;sackOK;TS;nop;wscale
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  1 19:26:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,block,in,4,0x0,,64,54323,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51236,22,0,S,2981726453,,65535,,mss;sackOK;TS;nop;wscale'
+        timestamp: 'Dec  1 19:26:00'
+        hostname: 'pfSense'
+        program_name: 'filterlog'
+
+**Phase 2: Completed decoding.
+        name: 'pf'
+        action: 'in'
+        dstip: '51236'
+        dstport: '0'
+        id: 'em0'
+        protocol: '60'
+        srcip: '192.168.10.20'
+        srcport: '22'
+
+**Phase 3: Completed filtering (rules).
+        id: '100103'
+        level: '6'
+        description: 'pfSense firewall block event.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '1'
+        mail: 'False'
+**Alert to be generated.
+
+Dec  1 19:25:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,pass,in,4,0x0,,64,54321,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51234,22,0,S,2981726451,,65535,,mss;sackOK;TS;nop;wscale
+
+**Phase 1: Completed pre-decoding.
+        full event: 'Dec  1 19:25:00 pfSense filterlog[12345]: 10,,1000000103,em0,match,pass,in,4,0x0,,64,54321,0,DF,6,tcp,60,192.168.0.50,192.168.10.20,51234,22,0,S,2981726451,,65535,,mss;sackOK;TS;nop;wscale'
+        timestamp: 'Dec  1 19:25:00'
+        hostname: 'pfSense'
+        program_name: 'filterlog'
+
+**Phase 2: Completed decoding.
+        name: 'pf'
+        action: 'in'
+        dstip: '51234'
+        dstport: '0'
+        id: 'em0'
+        protocol: '60'
+        srcip: '192.168.10.20'
+        srcport: '22'
+
+**Phase 3: Completed filtering (rules).
+        id: '100102'
+        level: '5'
+        description: 'pfSense firewall pass event on WAN/NAT.'
+        groups: '['local', 'syslog', 'pfsense']'
+        firedtimes: '1'
+        mail: 'False'
+**Alert to be generated.
+

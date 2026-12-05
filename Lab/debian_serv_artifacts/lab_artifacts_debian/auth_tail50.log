@@ -1,0 +1,50 @@
+2026-12-04T23:01:18.369952+00:00 Debian-serv sshd[6531]: Connection closed by authenticating user super-user 192.168.0.103 port 45800 [preauth]
+2026-12-04T23:01:18.649936+00:00 Debian-serv sshd[6533]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.103  user=super-user
+2026-12-04T23:01:20.740625+00:00 Debian-serv sshd[6533]: Failed password for super-user from 192.168.0.103 port 45802 ssh2
+2026-12-04T23:01:21.264524+00:00 Debian-serv sshd[6535]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.103  user=super-user
+2026-12-04T23:01:22.746748+00:00 Debian-serv sshd[6533]: Failed password for super-user from 192.168.0.103 port 45802 ssh2
+2026-12-04T23:01:22.761462+00:00 Debian-serv sshd[6533]: Failed password for super-user from 192.168.0.103 port 45802 ssh2
+2026-12-04T23:01:22.778771+00:00 Debian-serv sshd[6533]: Connection closed by authenticating user super-user 192.168.0.103 port 45802 [preauth]
+2026-12-04T23:01:23.891017+00:00 Debian-serv sshd[6537]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.103  user=super-user
+2026-12-04T23:01:23.964149+00:00 Debian-serv sshd[6535]: Failed password for super-user from 192.168.0.103 port 45806 ssh2
+2026-12-04T23:01:25.302325+00:00 Debian-serv sshd[6535]: Failed password for super-user from 192.168.0.103 port 45806 ssh2
+2026-12-04T23:01:25.316397+00:00 Debian-serv sshd[6535]: Failed password for super-user from 192.168.0.103 port 45806 ssh2
+2026-12-04T23:01:25.335509+00:00 Debian-serv sshd[6535]: Connection closed by authenticating user super-user 192.168.0.103 port 45806 [preauth]
+2026-12-04T23:01:25.865374+00:00 Debian-serv sshd[6537]: Failed password for super-user from 192.168.0.103 port 45808 ssh2
+2026-12-04T23:01:26.475463+00:00 Debian-serv sshd[6539]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.103  user=super-user
+2026-12-04T23:01:27.965605+00:00 Debian-serv sshd[6537]: Failed password for super-user from 192.168.0.103 port 45808 ssh2
+2026-12-04T23:01:27.982414+00:00 Debian-serv sshd[6537]: Failed password for super-user from 192.168.0.103 port 45808 ssh2
+2026-12-04T23:01:28.295268+00:00 Debian-serv sshd[6537]: Connection closed by authenticating user super-user 192.168.0.103 port 45808 [preauth]
+2026-12-04T23:01:28.828977+00:00 Debian-serv sshd[6539]: Failed password for super-user from 192.168.0.103 port 45810 ssh2
+2026-12-04T23:01:29.201169+00:00 Debian-serv sshd[6541]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.103  user=super-user
+2026-12-04T23:01:30.518877+00:00 Debian-serv sshd[6539]: Failed password for super-user from 192.168.0.103 port 45810 ssh2
+2026-12-04T23:01:30.538107+00:00 Debian-serv sshd[6539]: Failed password for super-user from 192.168.0.103 port 45810 ssh2
+2026-12-04T23:01:30.566116+00:00 Debian-serv sshd[6539]: Connection closed by authenticating user super-user 192.168.0.103 port 45810 [preauth]
+2026-12-04T23:01:30.900872+00:00 Debian-serv sshd[6541]: Failed password for super-user from 192.168.0.103 port 45812 ssh2
+2026-12-04T23:01:31.433496+00:00 Debian-serv sshd[6541]: Failed password for super-user from 192.168.0.103 port 45812 ssh2
+2026-12-04T23:01:31.447918+00:00 Debian-serv sshd[6541]: Failed password for super-user from 192.168.0.103 port 45812 ssh2
+2026-12-04T23:01:31.468750+00:00 Debian-serv sshd[6541]: Connection closed by authenticating user super-user 192.168.0.103 port 45812 [preauth]
+2026-12-04T23:01:38.317521+00:00 Debian-serv sudo: super-user : TTY=pts/0 ; PWD=/home/super-user ; USER=root ; COMMAND=/usr/bin/tail -n 5 /var/log/auth.log
+2026-12-04T23:01:38.321480+00:00 Debian-serv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by super-user(uid=1000)
+2026-12-04T23:01:38.329422+00:00 Debian-serv sudo: pam_unix(sudo:session): session closed for user root
+2026-12-04T23:01:43.063089+00:00 Debian-serv sudo: super-user : TTY=pts/0 ; PWD=/home/super-user ; USER=root ; COMMAND=/usr/bin/grep -E 2026-12-04T2[23]:|2026-12-05T /var/ossec/logs/alerts/alerts.json
+2026-12-04T23:01:43.064411+00:00 Debian-serv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by super-user(uid=1000)
+2026-12-04T23:01:43.106927+00:00 Debian-serv sudo: pam_unix(sudo:session): session closed for user root
+2026-12-04T23:17:01.625895+00:00 Debian-serv CRON[6586]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-04T23:17:01.638234+00:00 Debian-serv CRON[6586]: pam_unix(cron:session): session closed for user root
+2026-12-04T23:30:01.078189+00:00 Debian-serv CRON[6613]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-04T23:30:01.086030+00:00 Debian-serv CRON[6613]: pam_unix(cron:session): session closed for user root
+2026-12-04T23:32:42.475663+00:00 Debian-serv sudo: super-user : TTY=pts/0 ; PWD=/home/super-user ; USER=root ; COMMAND=/usr/bin/systemctl status wazuh-manager --no-pager
+2026-12-04T23:32:42.479333+00:00 Debian-serv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by super-user(uid=1000)
+2026-12-04T23:32:42.520104+00:00 Debian-serv sudo: pam_unix(sudo:session): session closed for user root
+2026-12-04T23:32:52.374506+00:00 Debian-serv sudo: super-user : TTY=pts/0 ; PWD=/home/super-user ; USER=root ; COMMAND=/usr/bin/cp /var/ossec/etc/ossec.conf /home/super-user/lab_artifacts_debian/ossec.conf
+2026-12-04T23:32:52.377493+00:00 Debian-serv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by super-user(uid=1000)
+2026-12-04T23:32:52.390316+00:00 Debian-serv sudo: pam_unix(sudo:session): session closed for user root
+2026-12-04T23:33:01.332684+00:00 Debian-serv sudo: super-user : TTY=pts/0 ; PWD=/home/super-user ; USER=root ; COMMAND=/usr/bin/cp -r /var/ossec/etc/decoders /home/super-user/lab_artifacts_debian/decoders
+2026-12-04T23:33:01.333691+00:00 Debian-serv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by super-user(uid=1000)
+2026-12-04T23:33:01.347653+00:00 Debian-serv sudo: pam_unix(sudo:session): session closed for user root
+2026-12-04T23:33:04.361237+00:00 Debian-serv sudo: super-user : TTY=pts/0 ; PWD=/home/super-user ; USER=root ; COMMAND=/usr/bin/cp -r /var/ossec/etc/rules /home/super-user/lab_artifacts_debian/rules
+2026-12-04T23:33:04.364030+00:00 Debian-serv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by super-user(uid=1000)
+2026-12-04T23:33:04.390765+00:00 Debian-serv sudo: pam_unix(sudo:session): session closed for user root
+2026-12-04T23:33:07.959848+00:00 Debian-serv sudo: super-user : TTY=pts/0 ; PWD=/home/super-user ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/auth.log
+2026-12-04T23:33:07.968852+00:00 Debian-serv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by super-user(uid=1000)

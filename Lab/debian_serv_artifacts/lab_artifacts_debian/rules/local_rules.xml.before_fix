@@ -1,0 +1,13 @@
+<group name="local,syslog,pfsense,">
+<rule id="100102" level="5">
+<if_sid>87700</if_sid>
+<match>,pass,</match>
+<description>pfSense firewall pass event on WAN/NAT.</description>
+</rule>
+
+<rule id="100103" level="6">
+<if_sid>87700</if_sid>
+<match>,block,</match>
+<description>pfSense firewall block event.</description>
+</rule>
+</group>

@@ -1,0 +1,40 @@
+** Alert 1796069036.241709: - local,syslog,pfsense,
+2026 Nov 30 20:03:56 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:03:57 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,15580,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+** Alert 1796069037.242013: - local,syslog,pfsense,
+2026 Nov 30 20:03:57 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:03:58 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,15619,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+** Alert 1796069042.242317: - local,syslog,pfsense,
+2026 Nov 30 20:04:02 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:04:03 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,15766,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+** Alert 1796069042.242621: - local,syslog,pfsense,
+2026 Nov 30 20:04:02 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:04:03 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,15793,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+** Alert 1796069053.242925: - local,syslog,pfsense,
+2026 Nov 30 20:04:13 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:04:14 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,17352,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+** Alert 1796069053.243229: - local,syslog,pfsense,
+2026 Nov 30 20:04:13 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:04:14 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,17394,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+** Alert 1796069058.243533: - local,syslog,pfsense,
+2026 Nov 30 20:04:18 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:04:19 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,17791,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+
+** Alert 1796069058.243837: - local,syslog,pfsense,
+2026 Nov 30 20:04:18 Debian-serv->192.168.10.1
+Rule: 100102 (level 6) -> 'pfSense blocked packet detected'
+Nov 30 20:04:19 filterlog[19989]: 4,,,1000000103,em0,match,block,in,4,0x0,,64,17756,0,DF,17,udp,238,192.168.0.102,255.255.255.255,6537,6537,218
+

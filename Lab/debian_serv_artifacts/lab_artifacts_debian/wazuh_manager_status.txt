@@ -1,0 +1,34 @@
+● wazuh-manager.service - Wazuh manager
+     Loaded: loaded (/lib/systemd/system/wazuh-manager.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-04 21:44:15 GMT; 1h 48min ago
+    Process: 4699 ExecStart=/usr/bin/env /var/ossec/bin/wazuh-control start (code=exited, status=0/SUCCESS)
+      Tasks: 228 (limit: 3482)
+     Memory: 2.3G
+        CPU: 3min 39.742s
+     CGroup: /system.slice/wazuh-manager.service
+             ├─4762 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─4765 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─4766 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─4769 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─4772 /var/ossec/framework/python/bin/python3 /var/ossec/api/scripts/wazuh_apid.py
+             ├─4809 /var/ossec/bin/wazuh-authd
+             ├─4829 /var/ossec/bin/wazuh-db
+             ├─4864 /var/ossec/bin/wazuh-execd
+             ├─4878 /var/ossec/bin/wazuh-analysisd
+             ├─4920 /var/ossec/bin/wazuh-syscheckd
+             ├─4944 /var/ossec/bin/wazuh-remoted
+             ├─4945 /var/ossec/bin/wazuh-remoted
+             ├─5048 /var/ossec/bin/wazuh-logcollector
+             ├─5068 /var/ossec/bin/wazuh-monitord
+             └─5087 /var/ossec/bin/wazuh-modulesd
+
+Dec 04 21:44:09 Debian-serv env[4699]: Started wazuh-syscheckd...
+Dec 04 21:44:10 Debian-serv env[4699]: Started wazuh-remoted...
+Dec 04 21:44:11 Debian-serv env[4699]: Started wazuh-logcollector...
+Dec 04 21:44:12 Debian-serv env[4699]: Started wazuh-monitord...
+Dec 04 21:44:12 Debian-serv env[5085]: 2026/12/04 21:44:12 wazuh-modulesd:router: INFO: Loaded router module.
+Dec 04 21:44:12 Debian-serv env[5085]: 2026/12/04 21:44:12 wazuh-modulesd:content_manager: INFO: Loaded content_manager module.
+Dec 04 21:44:12 Debian-serv env[5085]: 2026/12/04 21:44:12 wazuh-modulesd:inventory-harvester: INFO: Loaded Inventory harvester module.
+Dec 04 21:44:13 Debian-serv env[4699]: Started wazuh-modulesd...
+Dec 04 21:44:15 Debian-serv env[4699]: Completed.
+Dec 04 21:44:15 Debian-serv systemd[1]: Started wazuh-manager.service - Wazuh manager.
